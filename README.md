@@ -1,4 +1,4 @@
-# Axiom AI Coding Agent
+# Axiom - AI Coding Agent
 
 A modular AI coding agent built with Python, FastAPI, SQLite, pytest, and the OpenAI Responses API.
 
